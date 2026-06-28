@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-dotenv
+supabase
+openai
+anthropic
+pdfplumber
+python-docx
+langchain
+langchain-openai
+tiktoken
+python-multipart
+requests
+groq
+sentence-transformers
